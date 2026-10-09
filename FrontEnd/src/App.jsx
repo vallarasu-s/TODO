@@ -3,6 +3,8 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
+import {Login ,Register } from '../components/login'
+import Todo from '../components/todo'
 
 function App() {
   const [todo, setTodo] = useState([]);
@@ -10,7 +12,15 @@ function App() {
 
   return (
     <>
-    <input type="text" />
+    <div>
+      <Login/>
+      <Register/>
+    </div>
+
+    <div>
+      <Todo/>
+    </div>
+    
     </>
   )
 }
